@@ -22,3 +22,7 @@
 ### Projektorganisation
 
 - [Rückblick](https://github.com/stocyr/NASA_Project_2023/wiki/Rueckblick)
+
+### Wiki How-to
+
+- [Awesome-Wiki](https://github.com/MyHoneyBadger/awesome-github-wiki)
