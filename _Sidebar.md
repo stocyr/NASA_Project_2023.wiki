@@ -13,11 +13,15 @@
 - [Monitoring (Kamera / Sensoren)](https://github.com/stocyr/NASA_Project_2023/wiki/Monitoring)
 - [PCB](https://github.com/stocyr/NASA_Project_2023/wiki/PCB)
 
-### Abgabe / Versand
+### Christian Valley School Zusammenarbeit
 
-- [Project Description](https://github.com/stocyr/NASA_Project_2023/wiki/Project_Description_Document)
-- [Safety Documentation](https://github.com/stocyr/NASA_Project_2023/wiki/Safety_Documentation_Document)
-- [FedEx](https://github.com/stocyr/NASA_Project_2023/wiki/FedEx)
+- Abgabe
+  - [Project Description](https://github.com/stocyr/NASA_Project_2023/wiki/Project_Description_Document)
+  - [Safety Documentation](https://github.com/stocyr/NASA_Project_2023/wiki/Safety_Documentation_Document)
+- Versand
+  - [FedEx](https://github.com/stocyr/NASA_Project_2023/wiki/FedEx)
+- Kommunikation
+  - [Frageliste](https://github.com/stocyr/NASA_Project_2023/wiki/Frageliste_VCS)
 
 ### Projektorganisation
 
