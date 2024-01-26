@@ -12,6 +12,7 @@
 - [Wasserbehälter](https://github.com/stocyr/NASA_Project_2023/wiki/Wasserbehaelter)
 - [Monitoring (Kamera / Sensoren)](https://github.com/stocyr/NASA_Project_2023/wiki/Monitoring)
 - [PCB](https://github.com/stocyr/NASA_Project_2023/wiki/PCB)
+- [Allgemeine Materialien](https://github.com/stocyr/NASA_Project_2023/wiki/Allgemeine_Materialien)
 
 ### Christian Valley School Zusammenarbeit
 
