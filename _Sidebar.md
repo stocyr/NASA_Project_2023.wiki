@@ -1,24 +1,24 @@
 ### Vorbereitung
 
-- Experimente
-- Dateiablagen
-- Brainstorming
+- [Experimente](https://github.com/stocyr/NASA_Project_2023/wiki/Experimente)
+- [Dateiablagen](https://github.com/stocyr/NASA_Project_2023/wiki/Dateiablagen)
+- [Brainstorming](https://github.com/stocyr/NASA_Project_2023/wiki/Brainstorming)
 
 ### Prototyp Elemente
 
-- Pumpen
-- Motortreiber
-- Gehäuse
-- Wasserbehälter
-- Monitoring (Kamera / Sensoren)
-- PCB
+- [Pumpen](https://github.com/stocyr/NASA_Project_2023/wiki/Pumpen)
+- [Motortreiber](https://github.com/stocyr/NASA_Project_2023/wiki/Motortreiber)
+- [Gehäuse](https://github.com/stocyr/NASA_Project_2023/wiki/Gehaeuse)
+- [Wasserbehälter](https://github.com/stocyr/NASA_Project_2023/wiki/Wasserbehaelter)
+- [Monitoring (Kamera / Sensoren)](https://github.com/stocyr/NASA_Project_2023/wiki/Monitoring)
+- [PCB](https://github.com/stocyr/NASA_Project_2023/wiki/PCB)
 
 ### Abgabe / Versand
 
-- Project Description
-- Safety Documentation
-- FedEx
+- [Project Description](https://github.com/stocyr/NASA_Project_2023/wiki/Project_Description_Document)
+- [Safety Documentation](https://github.com/stocyr/NASA_Project_2023/wiki/Safety_Documentation_Document)
+- [FedEx](https://github.com/stocyr/NASA_Project_2023/wiki/FedEx)
 
 ### Projektorganisation
 
--[Rückblick](https://github.com/stocyr/NASA_Project_2023/wiki/Rueckblick)
+- [Rückblick](https://github.com/stocyr/NASA_Project_2023/wiki/Rueckblick)
